@@ -2297,6 +2297,11 @@
    "date": "2026-06-09 00:38"
   },
   {
+   "path": "Pioneer_Models/R47/keymap_R47.bin",
+   "size": 65,
+   "date": "2026-12-02 15:23"
+  },
+  {
    "path": "Pioneer_Models/R47/offimg/128k.bmp",
    "size": 12542,
    "date": "2026-12-02 15:00"
@@ -2708,8 +2713,8 @@
   },
   {
    "path": "models.json",
-   "size": 27289,
-   "date": "2026-12-02 15:14"
+   "size": 27334,
+   "date": "2026-12-02 15:18"
   },
   {
    "path": "scripts/generate-manifest.py",
@@ -2745,7 +2750,7 @@
    "date": "2026-11-27 17:14"
   },
   "Pioneer_Models": {
-   "date": "2026-12-02 15:17"
+   "date": "2026-12-02 15:23"
   },
   "Pioneer_Models/DM32": {
    "date": "2026-11-27 17:01"
@@ -2793,7 +2798,7 @@
    "date": "2026-02-18 17:57"
   },
   "Pioneer_Models/R47": {
-   "date": "2026-12-02 15:17"
+   "date": "2026-12-02 15:23"
   },
   "Pioneer_Models/R47/PROGRAMS": {
    "date": "2026-12-02 15:00"
