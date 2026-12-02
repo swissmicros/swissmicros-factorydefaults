@@ -2047,6 +2047,2636 @@
    "date": "2026-11-27 17:35"
   },
   {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/DMCP5_flash_3.58_R47-00.109.05.00b2.dmcp5.bin",
+   "size": 1755136,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/47DEFLT.p47",
+   "size": 505,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/47DEFLT.p47u",
+   "size": 558,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/47DEFLT.rtf",
+   "size": 974,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/ALMA47.p47",
+   "size": 81422,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/ALMA47.p47u",
+   "size": 95581,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/ALMA47.rtf",
+   "size": 24081,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/AN23ALL.p47",
+   "size": 2320,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/AN23ALL.p47u",
+   "size": 3186,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/AN23ALL.rtf",
+   "size": 3945,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/ATEXTing.p47",
+   "size": 3346,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/ATEXTing.p47u",
+   "size": 3996,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/ATEXTing.rtf",
+   "size": 5801,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/BMI.p47",
+   "size": 475,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/BMI.p47u",
+   "size": 401,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/BMI.rtf",
+   "size": 620,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/BUILD.md",
+   "size": 1660,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/Bairsto.p47",
+   "size": 2633,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/Bairsto.p47u",
+   "size": 10076,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/Bairsto.rtf",
+   "size": 7408,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/Binet1.p47",
+   "size": 449,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/Binet1.p47u",
+   "size": 1565,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/Binet1.rtf",
+   "size": 1311,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/BinetV4.p47",
+   "size": 587,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/BinetV4.p47u",
+   "size": 1410,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/BinetV4.rtf",
+   "size": 1472,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/C64FX.p47",
+   "size": 7712,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/C64FX.p47u",
+   "size": 5081,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/C64FX.rtf",
+   "size": 7046,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/ECA.p47",
+   "size": 1438,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/ECA.p47u",
+   "size": 3248,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/ECA.rtf",
+   "size": 4070,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/ELEM47.p47",
+   "size": 26714,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/ELEM47.p47u",
+   "size": 24732,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/ELEM47.rtf",
+   "size": 19945,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/Example-programs.txt",
+   "size": 9646,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/FFX.p47",
+   "size": 187,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/FFX.p47u",
+   "size": 458,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/FFX.rtf",
+   "size": 586,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/FactIt.p47",
+   "size": 253,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/FactIt.p47u",
+   "size": 1275,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/FactIt.rtf",
+   "size": 571,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/FactRec.p47",
+   "size": 197,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/FactRec.p47u",
+   "size": 834,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/FactRec.rtf",
+   "size": 579,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/FreFp2.p47",
+   "size": 351,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/FreFp2.p47u",
+   "size": 606,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/FreFp2.rtf",
+   "size": 669,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/FreeF.p47",
+   "size": 354,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/FreeF.p47u",
+   "size": 860,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/FreeF.rtf",
+   "size": 744,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/FreeFp.p47",
+   "size": 248,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/FreeFp.p47u",
+   "size": 731,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/FreeFp.rtf",
+   "size": 599,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/GRAPHS.p47",
+   "size": 1326,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/GRAPHS.p47u",
+   "size": 2549,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/GRAPHS.rtf",
+   "size": 2293,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/GRFNTS.p47",
+   "size": 1577,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/GRFNTS.p47u",
+   "size": 1772,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/GRFNTS.rtf",
+   "size": 3017,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/GudrmPL.p47",
+   "size": 544,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/GudrmPL.p47u",
+   "size": 1215,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/GudrmPL.rtf",
+   "size": 1237,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/HNSKEW.p47",
+   "size": 439,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/HNSKEW.p47u",
+   "size": 794,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/HNSKEW.rtf",
+   "size": 892,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/HP35fun.p47",
+   "size": 325,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/HP35fun.p47u",
+   "size": 799,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/HP35fun.rtf",
+   "size": 926,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/IBessI.p47",
+   "size": 175,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/IBessI.p47u",
+   "size": 898,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/IBessI.rtf",
+   "size": 506,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/INTDEMO.p47",
+   "size": 3945,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/INTDEMO.p47u",
+   "size": 3443,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/INTDEMO.rtf",
+   "size": 6258,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/JABB.p47",
+   "size": 913,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/JABB.p47u",
+   "size": 2040,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/JABB.rtf",
+   "size": 2031,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/Lander.p47",
+   "size": 1969,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/Lander.p47u",
+   "size": 2625,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/Lander.rtf",
+   "size": 3782,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/MANSLV2.p47",
+   "size": 6274,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/MANSLV2.p47u",
+   "size": 3560,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/MANSLV2.rtf",
+   "size": 5631,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/MIND.p47",
+   "size": 5736,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/MIND.p47u",
+   "size": 14256,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/MIND.rtf",
+   "size": 14592,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/MOON47.p47",
+   "size": 13308,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/MOON47.p47u",
+   "size": 16370,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/MOON47.rtf",
+   "size": 32118,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/Makefile",
+   "size": 1548,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/NAVINIT.p47",
+   "size": 90781,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/NAVINIT.p47u",
+   "size": 37809,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/NAVINIT.rtf",
+   "size": 141689,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/NQueens.p47",
+   "size": 981,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/NQueens.p47u",
+   "size": 1538,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/NQueens.rtf",
+   "size": 2408,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/OpAmp.p47",
+   "size": 1630,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/OpAmp.p47u",
+   "size": 1849,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/OpAmp.rtf",
+   "size": 4201,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/PAYCALC.p47",
+   "size": 1825,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/PAYCALC.p47u",
+   "size": 6542,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/PAYCALC.rtf",
+   "size": 3657,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/POL.p47",
+   "size": 136,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/POL.p47u",
+   "size": 444,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/POL.rtf",
+   "size": 389,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/PP.p47",
+   "size": 255,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/PP.p47u",
+   "size": 822,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/PP.rtf",
+   "size": 709,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/README.md",
+   "size": 1082,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/ROMANv2.p47",
+   "size": 1134,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/ROMANv2.p47u",
+   "size": 3589,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/ROMANv2.rtf",
+   "size": 2786,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/SETT.p47",
+   "size": 352,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/SETT.p47u",
+   "size": 694,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/SETT.rtf",
+   "size": 1162,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/SPIRALk.p47",
+   "size": 1251,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/SPIRALk.p47u",
+   "size": 1579,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/SPIRALk.rtf",
+   "size": 2094,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/STRUCT.p47",
+   "size": 15680,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/STRUCT.p47u",
+   "size": 16276,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/STRUCT.rtf",
+   "size": 17194,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/TRI\u2220.p47",
+   "size": 33567,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/TRI\u2220.p47u",
+   "size": 29895,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/TRI\u2220.rtf",
+   "size": 39602,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/TRI\u2221.p47",
+   "size": 3097,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/TRI\u2221.p47u",
+   "size": 3312,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/TRI\u2221.rtf",
+   "size": 7060,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/TSTAEQ.p47",
+   "size": 631,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/TSTAEQ.p47u",
+   "size": 1152,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/TSTAEQ.rtf",
+   "size": 1155,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/TSTPLOT.p47",
+   "size": 310,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/TSTPLOT.p47u",
+   "size": 394,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/TSTPLOT.rtf",
+   "size": 740,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/mkindex.py",
+   "size": 2271,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/sums.p47",
+   "size": 2661,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/sums.p47u",
+   "size": 1932,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/sums.rtf",
+   "size": 4235,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tstData.p47",
+   "size": 3734,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tstData.p47u",
+   "size": 1742,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tstData.rtf",
+   "size": 3972,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tvm/P1.p47",
+   "size": 359,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tvm/P1.p47u",
+   "size": 358,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tvm/P1.rtf",
+   "size": 743,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tvm/P10.p47",
+   "size": 370,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tvm/P10.p47u",
+   "size": 354,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tvm/P10.rtf",
+   "size": 730,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tvm/P11.p47",
+   "size": 502,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tvm/P11.p47u",
+   "size": 408,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tvm/P11.rtf",
+   "size": 827,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tvm/P12.p47",
+   "size": 444,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tvm/P12.p47u",
+   "size": 382,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tvm/P12.rtf",
+   "size": 738,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tvm/P12a.p47",
+   "size": 490,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tvm/P12a.p47u",
+   "size": 367,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tvm/P12a.rtf",
+   "size": 791,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tvm/P1b.p47",
+   "size": 385,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tvm/P1b.p47u",
+   "size": 360,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tvm/P1b.rtf",
+   "size": 789,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tvm/P2.p47",
+   "size": 487,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tvm/P2.p47u",
+   "size": 521,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tvm/P2.rtf",
+   "size": 965,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tvm/P3.p47",
+   "size": 332,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tvm/P3.p47u",
+   "size": 370,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tvm/P3.rtf",
+   "size": 738,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tvm/P4.p47",
+   "size": 332,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tvm/P4.p47u",
+   "size": 351,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tvm/P4.rtf",
+   "size": 706,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tvm/P5.p47",
+   "size": 329,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tvm/P5.p47u",
+   "size": 366,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tvm/P5.rtf",
+   "size": 695,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tvm/P5b.p47",
+   "size": 371,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tvm/P5b.p47u",
+   "size": 363,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tvm/P5b.rtf",
+   "size": 768,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tvm/P6.p47",
+   "size": 365,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tvm/P6.p47u",
+   "size": 367,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tvm/P6.rtf",
+   "size": 748,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tvm/P6b.p47",
+   "size": 368,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tvm/P6b.p47u",
+   "size": 334,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tvm/P6b.rtf",
+   "size": 767,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tvm/P7.p47",
+   "size": 345,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tvm/P7.p47u",
+   "size": 352,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tvm/P7.rtf",
+   "size": 756,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tvm/P8.p47",
+   "size": 345,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tvm/P8.p47u",
+   "size": 365,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tvm/P8.rtf",
+   "size": 737,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tvm/P9.p47",
+   "size": 367,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tvm/P9.p47u",
+   "size": 357,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tvm/P9.rtf",
+   "size": 727,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tvm/Pall.p47",
+   "size": 1228,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tvm/Pall.p47u",
+   "size": 1047,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tvm/Pall.rtf",
+   "size": 2304,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tvm/TT.p47",
+   "size": 171,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tvm/TT.p47u",
+   "size": 244,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tvm/TT.rtf",
+   "size": 535,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/R47.pg5",
+   "size": 1098716,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/STATE/xfnToC47user.s47",
+   "size": 1717,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/STATE/xfnToR47user.s47",
+   "size": 1692,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/128k.bmp",
+   "size": 12542,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/41cv.bmp",
+   "size": 12542,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/9100.bmp",
+   "size": 12542,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/9100A.bmp",
+   "size": 12542,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/BMW-R47.bmp",
+   "size": 12542,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/C47.bmp",
+   "size": 12542,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/C47fill.bmp",
+   "size": 12542,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/Clippy_YN.bmp",
+   "size": 12542,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/Egypt JM.bmp",
+   "size": 12610,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/Egyptian dancer JM.bmp",
+   "size": 12610,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/Engineer.bmp",
+   "size": 12610,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/Eye JM.bmp",
+   "size": 12610,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/Fig1.bmp",
+   "size": 12542,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/Giza JM.bmp",
+   "size": 12610,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/Horus JM.bmp",
+   "size": 12610,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/Nefertiti bust JM.bmp",
+   "size": 12610,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/Nefertiti face JM.bmp",
+   "size": 12610,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/PTab.bmp",
+   "size": 12542,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/Ramesses II Cairo JM.bmp",
+   "size": 12610,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/Ramesses II Colossus JM.bmp",
+   "size": 12610,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/Ramesses II tolerance JM.bmp",
+   "size": 12610,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/SeaTrollTK.bmp",
+   "size": 12542,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/Sphinx JM.bmp",
+   "size": 12610,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/Steve-Lisa.bmp",
+   "size": 12542,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/THT.bmp",
+   "size": 12542,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/Tall-keys.bmp",
+   "size": 12542,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/aboutfinder2.bmp",
+   "size": 12542,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/battersea.bmp",
+   "size": 12542,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/cat-out-of-bag.bmp",
+   "size": 12542,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/close_up_fg.bmp",
+   "size": 12542,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/controlpanel2.bmp",
+   "size": 12542,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/evoluon.bmp",
+   "size": 12542,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/fg.bmp",
+   "size": 12542,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/filament.bmp",
+   "size": 12542,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/global.bmp",
+   "size": 12542,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/hp35_diag.bmp",
+   "size": 12542,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/hp35lang.bmp",
+   "size": 12542,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/hp41-buttons.bmp",
+   "size": 12542,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/hp41-nasa.bmp",
+   "size": 12542,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/hp41-system.bmp",
+   "size": 12542,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/hp41-walk.bmp",
+   "size": 12542,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/hp85.bmp",
+   "size": 12542,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/jmlandscapeSA.bmp",
+   "size": 12542,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/kipling.bmp",
+   "size": 12542,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/magic-cap.bmp",
+   "size": 12542,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/mangamac.bmp",
+   "size": 12542,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/mascot47a.bmp",
+   "size": 12542,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/montreux.bmp",
+   "size": 12542,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/no-eq-detail.bmp",
+   "size": 12542,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/ophiuchus.bmp",
+   "size": 12542,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/pb100dd.bmp",
+   "size": 12542,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/pi_6205.bmp",
+   "size": 12542,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/ps-real.bmp",
+   "size": 12542,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/stuwdriel.bmp",
+   "size": 12542,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/tb2-lands.bmp",
+   "size": 12542,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/offimg/tiger.bmp",
+   "size": 12542,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/resources/DM42_qspi_3.x.bin",
+   "size": 1370864,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/resources/R47.map.zip",
+   "size": 202993,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/resources/install_R47_on_DM32.txt",
+   "size": 2263,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/resources/keymap_DM42.bin",
+   "size": 65,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/resources/keymap_R47.bin",
+   "size": 65,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/resources/testPgms.bin",
+   "size": 23288,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/resources/testPgms.txt",
+   "size": 442,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/resources/testPgms.zip",
+   "size": 80059,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2.dmcp5/update_R47.txt",
+   "size": 3597,
+   "date": "2026-11-28 12:53"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/DMCP5_flash_3.57_R47-00.109.05.00b2.bin",
+   "size": 1755136,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/47DEFLT.p47",
+   "size": 505,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/47DEFLT.p47u",
+   "size": 558,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/47DEFLT.rtf",
+   "size": 974,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/ALMA47.p47",
+   "size": 81422,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/ALMA47.p47u",
+   "size": 95581,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/ALMA47.rtf",
+   "size": 24081,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/AN23ALL.p47",
+   "size": 2320,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/AN23ALL.p47u",
+   "size": 3186,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/AN23ALL.rtf",
+   "size": 3945,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/ATEXTing.p47",
+   "size": 3346,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/ATEXTing.p47u",
+   "size": 3996,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/ATEXTing.rtf",
+   "size": 5801,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/BMI.p47",
+   "size": 475,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/BMI.p47u",
+   "size": 401,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/BMI.rtf",
+   "size": 620,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/BUILD.md",
+   "size": 1660,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/Bairsto.p47",
+   "size": 2633,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/Bairsto.p47u",
+   "size": 10076,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/Bairsto.rtf",
+   "size": 7408,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/Binet1.p47",
+   "size": 449,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/Binet1.p47u",
+   "size": 1565,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/Binet1.rtf",
+   "size": 1311,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/BinetV4.p47",
+   "size": 587,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/BinetV4.p47u",
+   "size": 1410,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/BinetV4.rtf",
+   "size": 1472,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/C64FX.p47",
+   "size": 7712,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/C64FX.p47u",
+   "size": 5081,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/C64FX.rtf",
+   "size": 7046,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/ECA.p47",
+   "size": 1438,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/ECA.p47u",
+   "size": 3248,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/ECA.rtf",
+   "size": 4070,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/ELEM47.p47",
+   "size": 26714,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/ELEM47.p47u",
+   "size": 24732,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/ELEM47.rtf",
+   "size": 19945,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/Example-programs.txt",
+   "size": 9646,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/FFX.p47",
+   "size": 187,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/FFX.p47u",
+   "size": 458,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/FFX.rtf",
+   "size": 586,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/FactIt.p47",
+   "size": 253,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/FactIt.p47u",
+   "size": 1275,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/FactIt.rtf",
+   "size": 571,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/FactRec.p47",
+   "size": 197,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/FactRec.p47u",
+   "size": 834,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/FactRec.rtf",
+   "size": 579,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/FreFp2.p47",
+   "size": 351,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/FreFp2.p47u",
+   "size": 606,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/FreFp2.rtf",
+   "size": 669,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/FreeF.p47",
+   "size": 354,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/FreeF.p47u",
+   "size": 860,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/FreeF.rtf",
+   "size": 744,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/FreeFp.p47",
+   "size": 248,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/FreeFp.p47u",
+   "size": 731,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/FreeFp.rtf",
+   "size": 599,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/GRAPHS.p47",
+   "size": 1326,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/GRAPHS.p47u",
+   "size": 2549,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/GRAPHS.rtf",
+   "size": 2293,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/GRFNTS.p47",
+   "size": 1577,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/GRFNTS.p47u",
+   "size": 1772,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/GRFNTS.rtf",
+   "size": 3017,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/GudrmPL.p47",
+   "size": 544,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/GudrmPL.p47u",
+   "size": 1215,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/GudrmPL.rtf",
+   "size": 1237,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/HNSKEW.p47",
+   "size": 439,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/HNSKEW.p47u",
+   "size": 794,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/HNSKEW.rtf",
+   "size": 892,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/HP35fun.p47",
+   "size": 325,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/HP35fun.p47u",
+   "size": 799,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/HP35fun.rtf",
+   "size": 926,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/IBessI.p47",
+   "size": 175,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/IBessI.p47u",
+   "size": 898,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/IBessI.rtf",
+   "size": 506,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/INTDEMO.p47",
+   "size": 3945,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/INTDEMO.p47u",
+   "size": 3443,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/INTDEMO.rtf",
+   "size": 6258,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/JABB.p47",
+   "size": 913,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/JABB.p47u",
+   "size": 2040,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/JABB.rtf",
+   "size": 2031,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/Lander.p47",
+   "size": 1969,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/Lander.p47u",
+   "size": 2625,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/Lander.rtf",
+   "size": 3782,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/MANSLV2.p47",
+   "size": 6274,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/MANSLV2.p47u",
+   "size": 3560,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/MANSLV2.rtf",
+   "size": 5631,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/MIND.p47",
+   "size": 5736,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/MIND.p47u",
+   "size": 14256,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/MIND.rtf",
+   "size": 14592,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/MOON47.p47",
+   "size": 13308,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/MOON47.p47u",
+   "size": 16370,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/MOON47.rtf",
+   "size": 32118,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/Makefile",
+   "size": 1548,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/NAVINIT.p47",
+   "size": 90781,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/NAVINIT.p47u",
+   "size": 37809,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/NAVINIT.rtf",
+   "size": 141689,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/NQueens.p47",
+   "size": 981,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/NQueens.p47u",
+   "size": 1538,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/NQueens.rtf",
+   "size": 2408,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/OpAmp.p47",
+   "size": 1630,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/OpAmp.p47u",
+   "size": 1849,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/OpAmp.rtf",
+   "size": 4201,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/PAYCALC.p47",
+   "size": 1825,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/PAYCALC.p47u",
+   "size": 6542,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/PAYCALC.rtf",
+   "size": 3657,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/POL.p47",
+   "size": 136,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/POL.p47u",
+   "size": 444,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/POL.rtf",
+   "size": 389,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/PP.p47",
+   "size": 255,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/PP.p47u",
+   "size": 822,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/PP.rtf",
+   "size": 709,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/README.md",
+   "size": 1082,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/ROMANv2.p47",
+   "size": 1134,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/ROMANv2.p47u",
+   "size": 3589,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/ROMANv2.rtf",
+   "size": 2786,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/SETT.p47",
+   "size": 352,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/SETT.p47u",
+   "size": 694,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/SETT.rtf",
+   "size": 1162,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/SPIRALk.p47",
+   "size": 1251,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/SPIRALk.p47u",
+   "size": 1579,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/SPIRALk.rtf",
+   "size": 2094,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/STRUCT.p47",
+   "size": 15680,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/STRUCT.p47u",
+   "size": 16276,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/STRUCT.rtf",
+   "size": 17194,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/TRI\u2220.p47",
+   "size": 33567,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/TRI\u2220.p47u",
+   "size": 29895,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/TRI\u2220.rtf",
+   "size": 39602,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/TRI\u2221.p47",
+   "size": 3097,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/TRI\u2221.p47u",
+   "size": 3312,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/TRI\u2221.rtf",
+   "size": 7060,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/TSTAEQ.p47",
+   "size": 631,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/TSTAEQ.p47u",
+   "size": 1152,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/TSTAEQ.rtf",
+   "size": 1155,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/TSTPLOT.p47",
+   "size": 310,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/TSTPLOT.p47u",
+   "size": 394,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/TSTPLOT.rtf",
+   "size": 740,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/mkindex.py",
+   "size": 2271,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/sums.p47",
+   "size": 2661,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/sums.p47u",
+   "size": 1932,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/sums.rtf",
+   "size": 4235,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tstData.p47",
+   "size": 3734,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tstData.p47u",
+   "size": 1742,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tstData.rtf",
+   "size": 3972,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tvm/P1.p47",
+   "size": 359,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tvm/P1.p47u",
+   "size": 358,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tvm/P1.rtf",
+   "size": 743,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tvm/P10.p47",
+   "size": 370,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tvm/P10.p47u",
+   "size": 354,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tvm/P10.rtf",
+   "size": 730,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tvm/P11.p47",
+   "size": 502,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tvm/P11.p47u",
+   "size": 408,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tvm/P11.rtf",
+   "size": 827,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tvm/P12.p47",
+   "size": 444,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tvm/P12.p47u",
+   "size": 382,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tvm/P12.rtf",
+   "size": 738,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tvm/P12a.p47",
+   "size": 490,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tvm/P12a.p47u",
+   "size": 367,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tvm/P12a.rtf",
+   "size": 791,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tvm/P1b.p47",
+   "size": 385,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tvm/P1b.p47u",
+   "size": 360,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tvm/P1b.rtf",
+   "size": 789,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tvm/P2.p47",
+   "size": 487,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tvm/P2.p47u",
+   "size": 521,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tvm/P2.rtf",
+   "size": 965,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tvm/P3.p47",
+   "size": 332,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tvm/P3.p47u",
+   "size": 370,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tvm/P3.rtf",
+   "size": 738,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tvm/P4.p47",
+   "size": 332,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tvm/P4.p47u",
+   "size": 351,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tvm/P4.rtf",
+   "size": 706,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tvm/P5.p47",
+   "size": 329,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tvm/P5.p47u",
+   "size": 366,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tvm/P5.rtf",
+   "size": 695,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tvm/P5b.p47",
+   "size": 371,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tvm/P5b.p47u",
+   "size": 363,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tvm/P5b.rtf",
+   "size": 768,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tvm/P6.p47",
+   "size": 365,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tvm/P6.p47u",
+   "size": 367,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tvm/P6.rtf",
+   "size": 748,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tvm/P6b.p47",
+   "size": 368,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tvm/P6b.p47u",
+   "size": 334,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tvm/P6b.rtf",
+   "size": 767,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tvm/P7.p47",
+   "size": 345,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tvm/P7.p47u",
+   "size": 352,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tvm/P7.rtf",
+   "size": 756,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tvm/P8.p47",
+   "size": 345,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tvm/P8.p47u",
+   "size": 365,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tvm/P8.rtf",
+   "size": 737,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tvm/P9.p47",
+   "size": 367,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tvm/P9.p47u",
+   "size": 357,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tvm/P9.rtf",
+   "size": 727,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tvm/Pall.p47",
+   "size": 1228,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tvm/Pall.p47u",
+   "size": 1047,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tvm/Pall.rtf",
+   "size": 2304,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tvm/TT.p47",
+   "size": 171,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tvm/TT.p47u",
+   "size": 244,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tvm/TT.rtf",
+   "size": 535,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/R47.pg5",
+   "size": 1098708,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/STATE/xfnToC47user.s47",
+   "size": 1717,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/STATE/xfnToR47user.s47",
+   "size": 1692,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/128k.bmp",
+   "size": 12542,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/41cv.bmp",
+   "size": 12542,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/9100.bmp",
+   "size": 12542,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/9100A.bmp",
+   "size": 12542,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/BMW-R47.bmp",
+   "size": 12542,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/C47.bmp",
+   "size": 12542,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/C47fill.bmp",
+   "size": 12542,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/Clippy_YN.bmp",
+   "size": 12542,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/Egypt JM.bmp",
+   "size": 12610,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/Egyptian dancer JM.bmp",
+   "size": 12610,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/Engineer.bmp",
+   "size": 12610,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/Eye JM.bmp",
+   "size": 12610,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/Fig1.bmp",
+   "size": 12542,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/Giza JM.bmp",
+   "size": 12610,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/Horus JM.bmp",
+   "size": 12610,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/Nefertiti bust JM.bmp",
+   "size": 12610,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/Nefertiti face JM.bmp",
+   "size": 12610,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/PTab.bmp",
+   "size": 12542,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/Ramesses II Cairo JM.bmp",
+   "size": 12610,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/Ramesses II Colossus JM.bmp",
+   "size": 12610,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/Ramesses II tolerance JM.bmp",
+   "size": 12610,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/SeaTrollTK.bmp",
+   "size": 12542,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/Sphinx JM.bmp",
+   "size": 12610,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/Steve-Lisa.bmp",
+   "size": 12542,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/THT.bmp",
+   "size": 12542,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/Tall-keys.bmp",
+   "size": 12542,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/aboutfinder2.bmp",
+   "size": 12542,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/battersea.bmp",
+   "size": 12542,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/cat-out-of-bag.bmp",
+   "size": 12542,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/close_up_fg.bmp",
+   "size": 12542,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/controlpanel2.bmp",
+   "size": 12542,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/evoluon.bmp",
+   "size": 12542,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/fg.bmp",
+   "size": 12542,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/filament.bmp",
+   "size": 12542,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/global.bmp",
+   "size": 12542,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/hp35_diag.bmp",
+   "size": 12542,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/hp35lang.bmp",
+   "size": 12542,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/hp41-buttons.bmp",
+   "size": 12542,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/hp41-nasa.bmp",
+   "size": 12542,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/hp41-system.bmp",
+   "size": 12542,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/hp41-walk.bmp",
+   "size": 12542,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/hp85.bmp",
+   "size": 12542,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/jmlandscapeSA.bmp",
+   "size": 12542,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/kipling.bmp",
+   "size": 12542,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/magic-cap.bmp",
+   "size": 12542,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/mangamac.bmp",
+   "size": 12542,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/mascot47a.bmp",
+   "size": 12542,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/montreux.bmp",
+   "size": 12542,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/no-eq-detail.bmp",
+   "size": 12542,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/ophiuchus.bmp",
+   "size": 12542,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/pb100dd.bmp",
+   "size": 12542,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/pi_6205.bmp",
+   "size": 12542,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/ps-real.bmp",
+   "size": 12542,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/stuwdriel.bmp",
+   "size": 12542,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/tb2-lands.bmp",
+   "size": 12542,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg/tiger.bmp",
+   "size": 12542,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/resources/DM42_qspi_3.x.bin",
+   "size": 1370864,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/resources/R47.map.zip",
+   "size": 202953,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/resources/install_R47_on_DM32.txt",
+   "size": 2263,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/resources/keymap_DM42.bin",
+   "size": 65,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/resources/keymap_R47.bin",
+   "size": 65,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/resources/testPgms.bin",
+   "size": 23288,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/resources/testPgms.txt",
+   "size": 442,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/resources/testPgms.zip",
+   "size": 80059,
+   "date": "2026-11-27 23:35"
+  },
+  {
+   "path": "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/update_R47.txt",
+   "size": 3597,
+   "date": "2026-11-27 23:35"
+  },
+  {
    "path": "scripts/generate-manifest.py",
    "size": 3864,
    "date": "2026-10-02 18:36"
@@ -2159,6 +4789,45 @@
   },
   "assets/fonts": {
    "date": "2026-02-23 04:35"
+  },
+  "r47-dmcp5-00.109.05.00b2": {
+   "date": "2026-11-27 23:35"
+  },
+  "r47-dmcp5-00.109.05.00b2.dmcp5": {
+   "date": "2026-11-28 12:53"
+  },
+  "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS": {
+   "date": "2026-11-28 12:53"
+  },
+  "r47-dmcp5-00.109.05.00b2.dmcp5/PROGRAMS/tvm": {
+   "date": "2026-11-28 12:53"
+  },
+  "r47-dmcp5-00.109.05.00b2.dmcp5/STATE": {
+   "date": "2026-11-28 12:53"
+  },
+  "r47-dmcp5-00.109.05.00b2.dmcp5/offimg": {
+   "date": "2026-11-28 12:53"
+  },
+  "r47-dmcp5-00.109.05.00b2.dmcp5/resources": {
+   "date": "2026-11-28 12:53"
+  },
+  "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2": {
+   "date": "2026-11-27 23:35"
+  },
+  "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS": {
+   "date": "2026-11-27 23:35"
+  },
+  "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/PROGRAMS/tvm": {
+   "date": "2026-11-27 23:35"
+  },
+  "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/STATE": {
+   "date": "2026-11-27 23:35"
+  },
+  "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/offimg": {
+   "date": "2026-11-27 23:35"
+  },
+  "r47-dmcp5-00.109.05.00b2/r47-dmcp5-00.109.05.00b2/resources": {
+   "date": "2026-11-27 23:35"
   },
   "scripts": {
    "date": "2026-11-27 17:14"
