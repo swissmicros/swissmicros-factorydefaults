@@ -1312,9 +1312,9 @@
    "date": "2026-08-25 23:50"
   },
   {
-   "path": "Pioneer_Models/R47/DMCP5_flash_3.58_R47-00.109.05.00b2.dmcp5.bin",
+   "path": "Pioneer_Models/R47/DMCP5_flash_3.58_R47-00.109.05.00b2.bin",
    "size": 1755136,
-   "date": "2026-12-02 15:00"
+   "date": "2026-12-02 15:14"
   },
   {
    "path": "Pioneer_Models/R47/PROGRAMS/47DEFLT.p47",
@@ -2287,11 +2287,6 @@
    "date": "2026-12-02 15:00"
   },
   {
-   "path": "Pioneer_Models/R47/R47.pg5",
-   "size": 1098716,
-   "date": "2026-12-02 15:00"
-  },
-  {
    "path": "Pioneer_Models/R47/STATE/xfnToC47user.s47",
    "size": 1717,
    "date": "2026-06-09 00:38"
@@ -2622,11 +2617,6 @@
    "date": "2026-12-02 15:00"
   },
   {
-   "path": "Pioneer_Models/R47/update_R47.txt",
-   "size": 3597,
-   "date": "2026-06-09 00:38"
-  },
-  {
    "path": "README.md",
    "size": 2385,
    "date": "2026-11-26 18:36"
@@ -2718,8 +2708,8 @@
   },
   {
    "path": "models.json",
-   "size": 27384,
-   "date": "2026-11-27 17:35"
+   "size": 27295,
+   "date": "2026-12-02 15:02"
   },
   {
    "path": "scripts/generate-manifest.py",
@@ -2755,7 +2745,7 @@
    "date": "2026-11-27 17:14"
   },
   "Pioneer_Models": {
-   "date": "2026-12-02 15:00"
+   "date": "2026-12-02 15:14"
   },
   "Pioneer_Models/DM32": {
    "date": "2026-11-27 17:01"
@@ -2803,7 +2793,7 @@
    "date": "2026-02-18 17:57"
   },
   "Pioneer_Models/R47": {
-   "date": "2026-12-02 15:00"
+   "date": "2026-12-02 15:14"
   },
   "Pioneer_Models/R47/PROGRAMS": {
    "date": "2026-12-02 15:00"
