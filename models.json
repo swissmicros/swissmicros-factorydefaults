@@ -298,7 +298,7 @@
       "name": "R47",
       "qspi": false,
       "files": [
-        "Pioneer_Models/R47/DMCP5_3.58_R47-00.109.05.00b2.bin",
+        "Pioneer_Models/R47/DMCP5_flash_3.58_R47-00.109.05.00b2.bin",
         "Pioneer_Models/R47/keymap_R47.bin",
         "Pioneer_Models/R47/PROGRAMS/47DEFLT.p47",
         "Pioneer_Models/R47/PROGRAMS/47DEFLT.p47u",
