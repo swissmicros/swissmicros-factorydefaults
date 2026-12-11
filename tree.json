@@ -2582,31 +2582,6 @@
    "date": "2026-12-02 15:00"
   },
   {
-   "path": "Pioneer_Models/R47/resources/DM42_qspi_3.x.bin",
-   "size": 1370864,
-   "date": "2026-12-02 15:00"
-  },
-  {
-   "path": "Pioneer_Models/R47/resources/R47.map.zip",
-   "size": 202993,
-   "date": "2026-12-02 15:00"
-  },
-  {
-   "path": "Pioneer_Models/R47/resources/install_R47_on_DM32.txt",
-   "size": 2263,
-   "date": "2026-12-02 15:00"
-  },
-  {
-   "path": "Pioneer_Models/R47/resources/keymap_DM42.bin",
-   "size": 65,
-   "date": "2026-12-02 15:00"
-  },
-  {
-   "path": "Pioneer_Models/R47/resources/keymap_R47.bin",
-   "size": 65,
-   "date": "2026-12-02 15:00"
-  },
-  {
    "path": "Pioneer_Models/R47/resources/testPgms.bin",
    "size": 23288,
    "date": "2026-12-02 15:00"
@@ -2615,11 +2590,6 @@
    "path": "Pioneer_Models/R47/resources/testPgms.txt",
    "size": 442,
    "date": "2026-06-09 00:38"
-  },
-  {
-   "path": "Pioneer_Models/R47/resources/testPgms.zip",
-   "size": 80059,
-   "date": "2026-12-02 15:00"
   },
   {
    "path": "README.md",
@@ -2713,8 +2683,8 @@
   },
   {
    "path": "models.json",
-   "size": 27334,
-   "date": "2026-12-02 15:18"
+   "size": 26996,
+   "date": "2026-12-02 15:24"
   },
   {
    "path": "scripts/generate-manifest.py",

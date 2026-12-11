@@ -552,14 +552,8 @@
         "Pioneer_Models/R47/offimg/stuwdriel.bmp",
         "Pioneer_Models/R47/offimg/tb2-lands.bmp",
         "Pioneer_Models/R47/offimg/tiger.bmp",
-        "Pioneer_Models/R47/resources/DM42_qspi_3.x.bin",
-        "Pioneer_Models/R47/resources/R47.map.zip",
-        "Pioneer_Models/R47/resources/install_R47_on_DM32.txt",
-        "Pioneer_Models/R47/resources/keymap_DM42.bin",
-        "Pioneer_Models/R47/resources/keymap_R47.bin",
         "Pioneer_Models/R47/resources/testPgms.bin",
-        "Pioneer_Models/R47/resources/testPgms.txt",
-        "Pioneer_Models/R47/resources/testPgms.zip"
+        "Pioneer_Models/R47/resources/testPgms.txt"
       ]
     }
   ]
